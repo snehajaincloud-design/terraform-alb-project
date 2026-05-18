@@ -1,0 +1,5 @@
+image_id =  "ami-07a00cf47dbbc844c"
+instance_type = "t3.small"
+key_name = "mumbai"
+vpc_security_group_id ="sg-0db17d1c8b25a838d"
+env = "dev"
